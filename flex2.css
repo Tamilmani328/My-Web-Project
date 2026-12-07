@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    height: 200px;
+    width: 800px;
+    border: solid rebeccapurple;
+    display: flex;
+
+
+}
+section div{
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    text-align: center;
+    color: azure;
+    background-color: blue;
+
+    
+
+
+}
+section div:nth-child(1){
+ 
+    flex-grow: 1 ;
+}
+section div:nth-child(2){
+ 
+    flex-grow: 0 ;
+}
+section div:nth-child(3){
+ 
+    flex-grow: 4 ;
+}
+section div:nth-child(4){
+ 
+    flex-grow: 5 ;
+}

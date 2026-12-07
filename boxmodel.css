@@ -1,0 +1,14 @@
+
+#product{
+    height:550px;
+  
+    border:solid blue;
+}
+#product article{
+    border:solid blue;
+    display: inline-block;
+    height: 20px;
+    width:50px ;
+    margin: 30px;
+    padding: 0px;
+}

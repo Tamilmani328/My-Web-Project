@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    height: 500px;
+    width: 800px;
+    border: solid blue;
+    background-color: gray;
+    margin: 100px auto;
+}
+section div{
+    height: 100px;
+    width: 100px;
+    border: solid orangered;
+    background-color: rgb(47, 186, 186);
+    display: inline-block;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+section div:nth-child(1){
+    background-color: red;
+    position: static;
+     
+
+    
+}
+section div:nth-child(2){
+    background-color: rgb(52, 55, 233);
+    /* position: absolute; */
+    position: relative;
+  
+}
+section div:nth-child(3){
+    background-color: rgb(198, 241, 23);
+    position: absolute;
+}
+section div:nth-child(4){
+    background-color:orange;
+    position: absolute;
+}
+
+button{
+    background-color: rgb(205, 13, 13);
+    color: azure;
+    border: none;
+    border-radius: 10px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+nav{
+    background-color: blue;
+    color: azure;
+    text-align: center;
+    position: sticky;
+    bottom: 0px;
+    top: 0px;
+    
+}

@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section {
+    height: 500px;
+    width: 700px;
+    border: solid black;
+    background-color:rgb(86, 118, 37);
+    display: flex;
+
+    justify-content:space-evenly;
+    /* use values are start ,center,end,space_evenly,space_between,space_around*/
+    align-items: center;
+    /* use values are start,center,end*/
+
+}
+section div{
+    height: 100px;
+    width: 100px;
+    border: solid blue;
+    background-color: blueviolet;
+    text-align: center;
+    color: azure;
+    font-weight: bold;
+}

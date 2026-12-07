@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return validate()">
+
+Name:
+<input type="text" id="name">
+<br><br>
+
+Password:
+<input type="password" id="pass">
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<script>
+function validate() {
+
+    let name = document.getElementById("name").value;
+    let pass = document.getElementById("pass").value;
+
+    if (name == "") {
+        alert("Enter your name");
+        return false;
+    }
+
+    if (pass == "") {
+        alert("Enter your password");
+        return false;
+    }
+
+    alert("Form Submitted Successfully");
+    return false;
+}
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
